@@ -1,0 +1,2 @@
+import{a as o}from"./chunk-3ORITFGV.js";import{a as i}from"./chunk-VRUURWMO.js";import{p as e}from"./chunk-EJ7PHHTM.js";e("@ui5/webcomponents-theming","sap_horizon",async()=>o);e("@ui5/webcomponents","sap_horizon",async()=>i,"host");var s=`:host{min-width:1px;overflow:visible;border:none;inset:unset;margin:0;padding:0}:host(:focus-visible){outline:none}:host(.ui5-popup-opening){opacity:.1}
+`;export{s as a};

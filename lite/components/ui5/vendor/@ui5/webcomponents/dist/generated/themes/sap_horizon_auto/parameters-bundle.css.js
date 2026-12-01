@@ -52,6 +52,11 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_avatar_icon_XL: var(--_ui5_avatar_fontsize_XL);
     --_ui5_avatar_group_button_focus_border: none;
     --_ui5_avatar_group_padding: .3rem;
+    --_ui5_avatar_group_focus_border_radius_xs: 1rem;
+    --_ui5_avatar_group_focus_border_radius_s: 1.5rem;
+    --_ui5_avatar_group_focus_border_radius_m: 2rem;
+    --_ui5_avatar_group_focus_border_radius_l: 2.5rem;
+    --_ui5_avatar_group_focus_border_radius_xl: 3.5rem;
     --_ui5-tag-height: 1rem;
     --_ui5-tag-padding-inline-icon-only: .313rem;
     --_ui5-tag-text-padding: .1875rem .25rem;
@@ -286,7 +291,6 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_daypicker_item_selected_between_text_font: var(--sapFontFamily);
     --_ui5_daypicker_item_selected_between_hover_background: var(--sapList_Hover_SelectionBackground);
     --_ui5_daypicker_item_now_box_shadow: inset 0 0 0 .35rem var(--sapList_Background);
-    --_ui5_daypicker_item_selected_text_outline: var(--_ui5-light-scheme, .0625rem solid var(--sapContent_FocusColor)) var(--_ui5-dark-scheme, .0625rem solid var(--sapSelectedColor));
     --_ui5_daypicker_item_now_not_selected_inset: 0;
     --_ui5_daypicker_item_now_inset: .3125rem;
     --_ui5_daypicker_item_now_border_color: var(--sapLegend_CurrentDateTime);
@@ -294,7 +298,6 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_daypicker_item_selected_hover: var(--sapList_Hover_Background);
     --_ui5_daypicker_item_border_radius_item: .5rem;
     --_ui5_daypicker_two_calendar_item_now_inset: .3125rem;
-    --_ui5_daypicker_item_selected__secondary_type_text_outline: var(--_ui5-light-scheme, .0625rem solid var(--sapContent_FocusColor)) var(--_ui5-dark-scheme, .0625rem solid var(--sapSelectedColor));
     --_ui5_daypicker_two_calendar_item_now_day_text_content: "";
     --_ui5_daypicker_two_calendar_item_now_selected_border_width: .125rem;
     --_ui5_daypicker_two_calendar_item_border_radius: .5rem;
@@ -334,7 +337,6 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_daypicker_item_selected_focus_color: var(--sapContent_FocusColor);
     --_ui5_daypicker_item_selected_focus_width: .125rem;
     --_ui5_daypicker_item_no_selected_inset: .375rem;
-    --_ui5_daypicker_item_now_border_focus_after: var(--_ui5-light-scheme, .125rem solid var(--sapContent_FocusColor)) var(--_ui5-dark-scheme, .125rem solid var(--sapList_SelectionBorderColor));
     --_ui5_daypicker_item_now_border_radius_focus_after: .3125rem;
     --_ui5_day_picker_item_selected_now_border_focus: .125rem solid var(--sapContent_FocusColor);
     --_ui5_day_picker_item_selected_now_border_radius_focus: .1875rem;
@@ -529,6 +531,11 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_popover_background: var(--sapGroup_ContentBackground);
     --_ui5_popover_box_shadow: var(--sapContent_Shadow2);
     --_ui5_popover_no_arrow_box_shadow: var(--sapContent_Shadow1);
+    --_ui5_popover_resize_handle_size: 1.5rem;
+    --_ui5_popover_resize_handle_icon_size: 1rem;
+    --_ui5_popover_resize_handle_offset: -.5rem;
+    --_ui5_popover_keyboard_resize_handle_corner_radius_focused: 1.75rem;
+    --_ui5_popover_focus_outline_offset: .0625rem;
     --_ui5_popup_content_padding_s: 1rem;
     --_ui5_popup_content_padding_m_l: 2rem;
     --_ui5_popup_content_padding_xl: 3rem;
@@ -596,7 +603,6 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_rating_indicator_readonly_item_height: var(--_ui5-compact-size, .75em)  var(--_ui5-cozy-size, .75em);
     --_ui5_rating_indicator_readonly_item_width: var(--_ui5-compact-size, .75em)  var(--_ui5-cozy-size, .75em);
     --_ui5_rating_indicator_readonly_item_spacing: .1875rem .1875rem;
-    --_ui5_rating_indicator_component_spacing: var(--_ui5-light-scheme, var(--_ui5-compact-size, .5rem 0px)  var(--_ui5-cozy-size, .5rem 0px)) var(--_ui5-dark-scheme, var(--_ui5-compact-size, .5rem 0)  var(--_ui5-cozy-size, .5rem 0px));
     --_ui5_rating_indicator_component_padding: .25rem;
     --_ui5_rating_indicator_item_size_s: 1.375rem;
     --_ui5_rating_indicator_item_size_l: 2rem;
@@ -732,11 +738,9 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_switch_text_with_label_width: 1.75rem;
     --_ui5_switch_text_width: var(--_ui5-compact-size, 1rem)  var(--_ui5-cozy-size, 1.25rem);
     --_ui5_switch_text_inactive_left: .1875rem;
-    --_ui5_switch_text_inactive_left_alternate: var(--_ui5-light-scheme, .0625rem) var(--_ui5-dark-scheme, 0);
     --_ui5_switch_text_inactive_right: auto;
     --_ui5_switch_text_inactive_right_alternate: 0;
     --_ui5_switch_text_active_left: var(--_ui5-compact-size, .1875rem)  var(--_ui5-cozy-size, .1875rem);
-    --_ui5_switch_text_active_left_alternate: var(--_ui5-light-scheme, .0625rem) var(--_ui5-dark-scheme, var(--_ui5-compact-size, .0625rem)  var(--_ui5-cozy-size, .0625rem));
     --_ui5_switch_text_active_color: var(--sapButton_Handle_Selected_TextColor);
     --_ui5_switch_text_inactive_color: var(--sapButton_Handle_TextColor);
     --_ui5_switch_text_semantic_accept_color: var(--sapButton_Handle_Positive_TextColor);
@@ -930,7 +934,7 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_calendar_header_middle_button_focus_after_height: calc(100% - .375rem) ;
     --_ui5_calendar_header_middle_button_focus_after_top_offset: .125rem;
     --_ui5_calendar_header_middle_button_focus_after_left_offset: .125rem;
-    --_ui5_calendar_header_arrow_button_box_shadow: 0 0 .125rem 0 rgb(85 107 130 / 72%);
+    --_ui5_calendar_header_arrow_button_box_shadow: none;
     --_ui5_calendar_header_middle_button_focus_background: transparent;
     --_ui5_calendar_header_middle_button_focus_outline: .125rem solid var(--sapContent_FocusColor);
     --_ui5_calendar_header_middle_button_focus_active_outline: .0625rem solid var(--sapContent_FocusColor);
@@ -1036,36 +1040,36 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5-toolbar-padding-right: .5rem;
     --_ui5-toolbar-item-margin-left: 0;
     --_ui5-toolbar-item-margin-right: .5rem;
-    --_ui5_number_input_error_focused_background: var(--sapField_Focus_Background);
-    --_ui5_number_input_button_state_hover_background_color: var(--sapField_Hover_Background);
-    --_ui5_number_input_error_hover_background: var(--sapField_Background);
-    --_ui5_number_input_border_style: none;
-    --_ui5_number_input_border_style_hover: none;
-    --_ui5_number_input_error_warning_information_border_style: none;
-    --_ui5_number_input_after_border_style: var(--_ui5_input_error_warning_border_style);
-    --_ui5_number_input_error_background_color: var(--_ui5_input_input_background_color);
-    --_ui5_number_input_button_background_color: transparent;
-    --_ui5_number_input_input_border: none;
-    --_ui5_number_input_input_margin_top: 0;
-    --_ui5_number_input_button_display: inline-flex;
-    --_ui5_number_input_button_left: 0;
-    --_ui5_number_input_button_right: 0;
-    --_ui5_number_input_input_border_focused_after: .125rem solid var(--sapField_Active_BorderColor);
-    --_ui5_number_input_input_border_top_bottom_focused_after: 0;
-    --_ui5_number_input_input_border_bottom_focused_after: 0;
-    --_ui5_number_input_input_border_top_information_focused_after: .0625rem;
-    --_ui5_number_input_input_border_bottom_information_focused_after: .0625rem;
-    --_ui5_number_input_input_border_radius_focused_after: .25rem;
-    --_ui5_number_input_input_information_border_color_focused_after: var(--sapField_InformationColor);
-    --_ui5_number_input_input_warning_border_color_focused_after: var(--sapField_WarningColor);
-    --_ui5_number_input_input_success_border_color_focused_after: var(--sapField_SuccessColor);
-    --_ui5_number_input_input_error_border_color_focused_after: var(--sapField_InvalidColor);
-    --_ui5_number_input_disabled_button_background: none;
-    --_ui5_number_input_border_color_hover: none;
-    --_ui5_number_input_border_hover: none;
+    --_ui5_numeric_input_error_focused_background: var(--sapField_Focus_Background);
+    --_ui5_numeric_input_button_state_hover_background_color: var(--sapField_Hover_Background);
+    --_ui5_numeric_input_error_hover_background: var(--sapField_Background);
+    --_ui5_numeric_input_border_style: none;
+    --_ui5_numeric_input_border_style_hover: none;
+    --_ui5_numeric_input_error_warning_information_border_style: none;
+    --_ui5_numeric_input_after_border_style: var(--_ui5_input_error_warning_border_style);
+    --_ui5_numeric_input_error_background_color: var(--_ui5_input_input_background_color);
+    --_ui5_numeric_input_button_background_color: transparent;
+    --_ui5_numeric_input_input_border: none;
+    --_ui5_numeric_input_input_margin_top: 0;
+    --_ui5_numeric_input_button_display: inline-flex;
+    --_ui5_numeric_input_button_left: 0;
+    --_ui5_numeric_input_button_right: 0;
+    --_ui5_numeric_input_input_border_focused_after: .125rem solid var(--sapField_Active_BorderColor);
+    --_ui5_numeric_input_input_border_top_bottom_focused_after: 0;
+    --_ui5_numeric_input_input_border_bottom_focused_after: 0;
+    --_ui5_numeric_input_input_border_top_information_focused_after: .0625rem;
+    --_ui5_numeric_input_input_border_bottom_information_focused_after: .0625rem;
+    --_ui5_numeric_input_input_border_radius_focused_after: .25rem;
+    --_ui5_numeric_input_input_information_border_color_focused_after: var(--sapField_InformationColor);
+    --_ui5_numeric_input_input_warning_border_color_focused_after: var(--sapField_WarningColor);
+    --_ui5_numeric_input_input_success_border_color_focused_after: var(--sapField_SuccessColor);
+    --_ui5_numeric_input_input_error_border_color_focused_after: var(--sapField_InvalidColor);
+    --_ui5_numeric_input_disabled_button_background: none;
+    --_ui5_numeric_input_border_color_hover: none;
+    --_ui5_numeric_input_border_hover: none;
     --_ui5_input_input_background_color: transparent;
-    --_ui5_number_input_padding_with_step_buttons: var(--_ui5-compact-size, 2rem)  var(--_ui5-cozy-size, 2.5rem);
-    --_ui5_number_input_input_error_background_color: inherit;
+    --_ui5_numeric_input_padding_with_step_buttons: var(--_ui5-compact-size, 2rem)  var(--_ui5-cozy-size, 2.5rem);
+    --_ui5_numeric_input_input_error_background_color: inherit;
     --_ui5_load_more_padding: 0;
     --_ui5_load_more_border: 1px top solid transparent;
     --_ui5_load_more_border_radius: none;
@@ -1186,9 +1190,8 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --___ui5-test-cozy-only: red;
     --___ui5-test-both: var(--_ui5-compact-size, blue)  var(--_ui5-cozy-size, red);
     --___ui5-test-compact-only: var(--_ui5-compact-size, blue) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
-    --_ui5_slider_tooltip_height: var(--_ui5-light-scheme, var(--_ui5-compact-size, 1.375rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8))) var(--_ui5-dark-scheme, var(--_ui5-compact-size, 1rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8)));
     --_ui5_slider_tooltip_padding: var(--_ui5-compact-size, .25rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
-    --_ui5_number_input_min_width: var(--_ui5-compact-size, 6rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
+    --_ui5_numeric_input_min_width: var(--_ui5-compact-size, 6rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
     --_ui5_rotation_90deg: rotate(90deg);
     --_ui5_rotation_minus_90deg: rotate(-90deg);
     --_ui5_icon_transform_scale: none;
@@ -1199,4 +1202,40 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_popover_left_arrow_margin: .125rem 0 0 .25rem;
     --_ui5_dialog_resize_cursor: se-resize;
     --_ui5_menu_submenu_margin_offset: -.25rem 0
+}
+:dir(rtl) {
+    --_ui5_icon_transform_scale: scale(-1, 1);
+    --_ui5_panel_toggle_btn_rotation: var(--_ui5_rotation_minus_90deg);
+    --_ui5_popover_upward_arrow_margin: .1875rem .125rem 0 0;
+    --_ui5_popover_right_arrow_margin: .1875rem .25rem 0 0;
+    --_ui5_popover_downward_arrow_margin: -.4375rem .125rem 0 0;
+    --_ui5_popover_left_arrow_margin: .1875rem -.375rem 0 0;
+    --_ui5_dialog_resize_cursor: sw-resize;
+    --_ui5_menu_submenu_margin_offset: 0 -.25rem;
+    --_ui5_segmented_btn_item_border_left: .0625rem;
+    --_ui5_segmented_btn_item_border_right: .0625rem;
+    --_ui5_progress_indicator_bar_border_radius: .5rem;
+    --_ui5_progress_indicator_remaining_bar_border_radius: .25rem
+}
+@media (prefers-color-scheme: light) {
+    :host {
+        --_ui5_daypicker_item_selected_text_outline: .0625rem solid var(--sapContent_FocusColor);
+        --_ui5_daypicker_item_selected__secondary_type_text_outline: .0625rem solid var(--sapContent_FocusColor);
+        --_ui5_daypicker_item_now_border_focus_after: .125rem solid var(--sapContent_FocusColor);
+        --_ui5_rating_indicator_component_spacing: var(--_ui5-compact-size, .5rem 0px)  var(--_ui5-cozy-size, .5rem 0px);
+        --_ui5_switch_text_inactive_left_alternate: .0625rem;
+        --_ui5_switch_text_active_left_alternate: .0625rem;
+        --_ui5_slider_tooltip_height: var(--_ui5-compact-size, 1.375rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8))
+    }
+}
+@media (prefers-color-scheme: dark) {
+    :host {
+        --_ui5_daypicker_item_selected_text_outline: .0625rem solid var(--sapSelectedColor);
+        --_ui5_daypicker_item_selected__secondary_type_text_outline: .0625rem solid var(--sapSelectedColor);
+        --_ui5_daypicker_item_now_border_focus_after: .125rem solid var(--sapList_SelectionBorderColor);
+        --_ui5_rating_indicator_component_spacing: var(--_ui5-compact-size, .5rem 0)  var(--_ui5-cozy-size, .5rem 0px);
+        --_ui5_switch_text_inactive_left_alternate: 0;
+        --_ui5_switch_text_active_left_alternate: var(--_ui5-compact-size, .0625rem)  var(--_ui5-cozy-size, .0625rem);
+        --_ui5_slider_tooltip_height: var(--_ui5-compact-size, 1rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8))
+    }
 }`;export{_ as default};

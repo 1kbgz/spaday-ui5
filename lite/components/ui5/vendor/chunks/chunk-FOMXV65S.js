@@ -1,0 +1,1 @@
+import{a as c}from"./chunk-G3KZNLSO.js";import{a as n}from"./chunk-JPWPPHRP.js";var e=new Map;n(t=>{e.delete(`${t}_normal`)});var l=t=>{let a=`${t.getMetadata().getTag()}_normal`;if(!e.has(a)){let r=c(t),o=new CSSStyleSheet;o.replaceSync(r),e.set(a,[o])}return e.get(a)},y=l;export{y as a};

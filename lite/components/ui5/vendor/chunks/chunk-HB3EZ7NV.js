@@ -1,0 +1,1 @@
+import{a as o}from"./chunk-7LOFJPOL.js";import{m as r}from"./chunk-FUASYSN6.js";import{a}from"./chunk-3CUALI4I.js";import{b as e}from"./chunk-6BNBLPTY.js";var t;a(()=>{t=void 0});var f=()=>(t===void 0&&(t=r()),t.firstDayOfWeek),i=e("LegacyDateFormats"),c=i?o.getLegacyDateCalendarCustomizing:()=>[];export{f as a,c as b};

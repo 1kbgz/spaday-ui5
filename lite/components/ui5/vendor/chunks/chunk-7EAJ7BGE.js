@@ -1,0 +1,1 @@
+import{a as s}from"./chunk-FOMXV65S.js";import{a as e}from"./chunk-6IXTT53B.js";var a=o=>{let r=o.constructor,t=o.shadowRoot;if(!t){console.warn("There is no shadow root to update");return}t.adoptedStyleSheets=[e(),...s(r)],r.renderer(o,t)},c=a;export{c as a};

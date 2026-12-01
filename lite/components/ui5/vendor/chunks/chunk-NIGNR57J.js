@@ -1,0 +1,2 @@
+import{a as o}from"./chunk-3ORITFGV.js";import{a as r}from"./chunk-VRUURWMO.js";import{p as e}from"./chunk-EJ7PHHTM.js";e("@ui5/webcomponents-theming","sap_horizon",async()=>o);e("@ui5/webcomponents","sap_horizon",async()=>r,"host");var p=`.ui5-breadcrumbs-popover::part(content){padding:0}.ui5-breadcrumbs-popover-footer{display:flex;justify-content:flex-end;width:100%;padding-right:.5rem;align-items:center}
+`;export{p as a};

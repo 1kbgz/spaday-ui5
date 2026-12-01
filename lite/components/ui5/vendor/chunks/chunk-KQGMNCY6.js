@@ -1,0 +1,1 @@
+import{a as c}from"./chunk-RG5TPO3Q.js";import{b as n}from"./chunk-I5YWHJWG.js";import{a as o}from"./chunk-YGQ7LAQG.js";var a=new Map,r=async g=>{let t=o(g),e=t.getLanguage();return a.has(e)||(await n(t.getLanguage(),t.getRegion(),t.getScript()),a.set(e,new c(t))),a.get(e)},f=r;export{f as a};

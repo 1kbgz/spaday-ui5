@@ -1,1 +1,1 @@
-import{a,b}from"../../../chunks/chunk-N3B52OEA.js";import"../../../chunks/chunk-EULDXFVE.js";import"../../../chunks/chunk-MEPSEFGA.js";import"../../../chunks/chunk-VC46IEJQ.js";export{a as isUI5ElementClass,b as preprocess};
+import{a,b}from"../../../chunks/chunk-5VOPX2SH.js";import"../../../chunks/chunk-UMHEFG2W.js";import"../../../chunks/chunk-T6CBEODV.js";import"../../../chunks/chunk-VC46IEJQ.js";export{a as isUI5ElementClass,b as preprocess};

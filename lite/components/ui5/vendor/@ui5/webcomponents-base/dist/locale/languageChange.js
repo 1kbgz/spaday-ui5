@@ -1,1 +1,1 @@
-import{a,b,c}from"../../../../chunks/chunk-SX4HH543.js";import"../../../../chunks/chunk-WH2ZNURH.js";import"../../../../chunks/chunk-VC46IEJQ.js";export{a as attachLanguageChange,b as detachLanguageChange,c as fireLanguageChange};
+import{a,b,c}from"../../../../chunks/chunk-RMO5E2TQ.js";import"../../../../chunks/chunk-M5GDH3JK.js";import"../../../../chunks/chunk-VC46IEJQ.js";export{a as attachLanguageChange,b as detachLanguageChange,c as fireLanguageChange};

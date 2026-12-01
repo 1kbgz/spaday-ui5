@@ -1,1 +1,0 @@
-import{a as t}from"./chunk-QZOFCCBB.js";import{a,b as e}from"./chunk-TWCFJRD2.js";function i(){return e(a,{children:t.call(this,{ariaValueMax:this.valueMax,ariaValueMin:this.valueMin,ariaValueNow:this.valueNow,ariaValueText:this.valueText})})}export{i as a};

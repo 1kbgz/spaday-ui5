@@ -1,0 +1,1 @@
+import{a}from"./chunk-YGQ7LAQG.js";import{a as t}from"./chunk-QV7RTFWK.js";import{b as e}from"./chunk-HB3EZ7NV.js";var r=()=>{},g={getABAPDateFormat:r,getCustomIslamicCalendarData:e,getLanguageTag:()=>a().toString(),getCalendarType:t,getTrailingCurrencyCode:()=>!0,getCustomLocaleData:()=>({}),getCalendarWeekNumbering:()=>"Default"},i=g;export{i as a};

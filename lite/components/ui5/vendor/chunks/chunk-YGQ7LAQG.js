@@ -1,0 +1,1 @@
+import{a as c}from"./chunk-4JXDBWQX.js";import{a as r}from"./chunk-VM7EOBGH.js";import{ia as a}from"./chunk-EJ7PHHTM.js";import{d as n}from"./chunk-D2RESLKF.js";var o=new Map,i=e=>(o.has(e)||o.set(e,new r(e)),o.get(e)),f=e=>{try{if(e&&typeof e=="string")return i(e)}catch{}return new r(n)},u=e=>{if(e)return f(e);let t=a();return t?i(t):f(c())},p=u;export{p as a};

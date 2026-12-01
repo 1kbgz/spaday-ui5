@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-U5JJALDH.js";import{b as t}from"./chunk-MNCQVEZB.js";function i(){return t("div",{class:{"ui5-di-rect":this.placement===e.On,"ui5-di-needle":this.placement!==e.On}})}export{i as a};

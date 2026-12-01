@@ -1,0 +1,1 @@
+import{b as i}from"./chunk-FRVTY5TY.js";import{a as n}from"./chunk-XGQUFJVZ.js";import{c as t}from"./chunk-XWZ67TRL.js";import{H as r}from"./chunk-EJ7PHHTM.js";var f=o=>{let e=i(r());return!o&&e?n(e):o?t(o):t("SAP-icons")},g=f;export{g as a};

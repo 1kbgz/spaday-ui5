@@ -1,0 +1,1 @@
+import{a as r}from"./chunk-E6PVEBFL.js";import{j as d,k as t}from"./chunk-FUASYSN6.js";import{a}from"./chunk-3CUALI4I.js";var n,e;a(()=>{n=void 0,e=void 0});var p=()=>(n===void 0&&(n=d()),n&&n in r?n:r.Gregorian),y=()=>(e===void 0&&(e=t()),e&&e in r,e);export{p as a,y as b};

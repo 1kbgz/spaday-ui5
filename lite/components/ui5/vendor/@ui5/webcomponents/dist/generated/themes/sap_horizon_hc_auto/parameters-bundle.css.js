@@ -145,7 +145,6 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_bar-start-container-padding-start: 1rem;
     --_ui5_bar-mid-container-padding-start-end: .5rem;
     --_ui5_bar-end-container-padding-end: 1rem;
-    --_ui5_bar_subheader_margin-top: var(--_ui5-light-scheme, -.0625rem) var(--_ui5-dark-scheme, -.125rem);
     --_ui5_breadcrumbs_current_location_color: var(--sapTextColor);
     --_ui5_breadcrumbs_separator_color: var(--sapTextColor);
     --_ui5_busy_indicator_color: var(--sapContent_BusyColor);
@@ -533,6 +532,11 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_popover_background: var(--sapGroup_ContentBackground);
     --_ui5_popover_box_shadow: var(--sapContent_Shadow2);
     --_ui5_popover_no_arrow_box_shadow: var(--sapContent_Shadow1);
+    --_ui5_popover_resize_handle_size: 1.5rem;
+    --_ui5_popover_resize_handle_icon_size: 1rem;
+    --_ui5_popover_resize_handle_offset: -.5rem;
+    --_ui5_popover_keyboard_resize_handle_corner_radius_focused: 1.75rem;
+    --_ui5_popover_focus_outline_offset: .0625rem;
     --_ui5_popup_block_layer_background: var(--sapBlockLayer_Background);
     --_ui5_popup_block_layer_opacity: .3;
     --_ui5_popup_content_padding_s: 1rem;
@@ -1147,8 +1151,8 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --___ui5-test-compact-only: var(--_ui5-compact-size, blue) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
     --_ui5_slider_tooltip_height: var(--_ui5-compact-size, 1rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
     --_ui5_slider_tooltip_padding: var(--_ui5-compact-size, .25rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
-    --_ui5_number_input_min_width: var(--_ui5-compact-size, 6rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
-    --_ui5_number_input_padding_with_step_buttons: var(--_ui5-compact-size, 2rem)  var(--_ui5-cozy-size, 2.5rem);
+    --_ui5_numeric_input_min_width: var(--_ui5-compact-size, 6rem) var(--_ui5-cozy-size, var(--_ui5-f2d95f8));
+    --_ui5_numeric_input_padding_with_step_buttons: var(--_ui5-compact-size, 2rem)  var(--_ui5-cozy-size, 2.5rem);
     --_ui5_rotation_90deg: rotate(90deg);
     --_ui5_rotation_minus_90deg: rotate(-90deg);
     --_ui5_icon_transform_scale: none;
@@ -1159,32 +1163,56 @@ import"../../../../../../chunks/chunk-VC46IEJQ.js";var _=`:host {
     --_ui5_popover_left_arrow_margin: .125rem 0 0 .25rem;
     --_ui5_dialog_resize_cursor: se-resize;
     --_ui5_menu_submenu_margin_offset: -.25rem 0;
-    --_ui5_number_input_error_focused_background: var(--sapField_InvalidBackground);
-    --_ui5_number_input_button_state_hover_background_color: var(--sapField_Background);
-    --_ui5_number_input_error_hover_background: var(--sapField_InvalidBackground);
-    --_ui5_number_input_border_style: 2px solid var(--sapField_BorderColor);
-    --_ui5_number_input_border_style_hover: 2px solid var(--sapField_Hover_BorderColor);
-    --_ui5_number_input_error_warning_information_border_style: dashed;
-    --_ui5_number_input_after_border_style: none;
-    --_ui5_number_input_error_background_color: transparent;
-    --_ui5_number_input_button_background_color: var(--sapField_Background);
-    --_ui5_number_input_input_border: 1px solid transparent;
-    --_ui5_number_input_input_margin_top: -.0625rem;
-    --_ui5_number_input_button_display: inline-block;
-    --_ui5_number_input_button_left: 0;
-    --_ui5_number_input_button_right: 0;
-    --_ui5_number_input_input_border_focused_after: var(--_ui5_input_focus_border_width) dotted var(--sapField_Active_BorderColor);
-    --_ui5_number_input_input_border_top_bottom_focused_after: .125rem;
-    --_ui5_number_input_input_border_bottom_focused_after: .1875rem;
-    --_ui5_number_input_input_border_top_information_focused_after: .0625rem;
-    --_ui5_number_input_input_border_bottom_information_focused_after: .0625rem;
-    --_ui5_number_input_input_border_radius_focused_after: 0;
-    --_ui5_number_input_input_information_border_color_focused_after: var(--sapField_BorderColor);
-    --_ui5_number_input_input_warning_border_color_focused_after: var(--sapField_BorderColor);
-    --_ui5_number_input_input_success_border_color_focused_after: var(--sapField_BorderColor);
-    --_ui5_number_input_input_error_border_color_focused_after: var(--sapField_BorderColor);
-    --_ui5_number_input_disabled_button_background: var(--sapField_ReadOnly_Background);
-    --_ui5_number_input_border_color_hover: var(--sapField_Hover_Background);
-    --_ui5_number_input_border_hover: 2px solid var(--sapField_Hover_BorderColor);
+    --_ui5_numeric_input_error_focused_background: var(--sapField_InvalidBackground);
+    --_ui5_numeric_input_button_state_hover_background_color: var(--sapField_Background);
+    --_ui5_numeric_input_error_hover_background: var(--sapField_InvalidBackground);
+    --_ui5_numeric_input_border_style: 2px solid var(--sapField_BorderColor);
+    --_ui5_numeric_input_border_style_hover: 2px solid var(--sapField_Hover_BorderColor);
+    --_ui5_numeric_input_error_warning_information_border_style: dashed;
+    --_ui5_numeric_input_after_border_style: none;
+    --_ui5_numeric_input_error_background_color: transparent;
+    --_ui5_numeric_input_button_background_color: var(--sapField_Background);
+    --_ui5_numeric_input_input_border: 1px solid transparent;
+    --_ui5_numeric_input_input_margin_top: -.0625rem;
+    --_ui5_numeric_input_button_display: inline-block;
+    --_ui5_numeric_input_button_left: 0;
+    --_ui5_numeric_input_button_right: 0;
+    --_ui5_numeric_input_input_border_focused_after: var(--_ui5_input_focus_border_width) dotted var(--sapField_Active_BorderColor);
+    --_ui5_numeric_input_input_border_top_bottom_focused_after: .125rem;
+    --_ui5_numeric_input_input_border_bottom_focused_after: .1875rem;
+    --_ui5_numeric_input_input_border_top_information_focused_after: .0625rem;
+    --_ui5_numeric_input_input_border_bottom_information_focused_after: .0625rem;
+    --_ui5_numeric_input_input_border_radius_focused_after: 0;
+    --_ui5_numeric_input_input_information_border_color_focused_after: var(--sapField_BorderColor);
+    --_ui5_numeric_input_input_warning_border_color_focused_after: var(--sapField_BorderColor);
+    --_ui5_numeric_input_input_success_border_color_focused_after: var(--sapField_BorderColor);
+    --_ui5_numeric_input_input_error_border_color_focused_after: var(--sapField_BorderColor);
+    --_ui5_numeric_input_disabled_button_background: var(--sapField_ReadOnly_Background);
+    --_ui5_numeric_input_border_color_hover: var(--sapField_Hover_Background);
+    --_ui5_numeric_input_border_hover: 2px solid var(--sapField_Hover_BorderColor);
     --_ui5_input_input_background_color: var(--sapField_InvalidBackground)
+}
+:dir(rtl) {
+    --_ui5_icon_transform_scale: scale(-1, 1);
+    --_ui5_panel_toggle_btn_rotation: var(--_ui5_rotation_minus_90deg);
+    --_ui5_popover_upward_arrow_margin: .1875rem .125rem 0 0;
+    --_ui5_popover_right_arrow_margin: .1875rem .25rem 0 0;
+    --_ui5_popover_downward_arrow_margin: -.4375rem .125rem 0 0;
+    --_ui5_popover_left_arrow_margin: .1875rem -.375rem 0 0;
+    --_ui5_dialog_resize_cursor: sw-resize;
+    --_ui5_menu_submenu_margin_offset: 0 -.25rem;
+    --_ui5_segmented_btn_item_border_left: .0625rem;
+    --_ui5_segmented_btn_item_border_right: .0625rem;
+    --_ui5_progress_indicator_bar_border_radius: .5rem;
+    --_ui5_progress_indicator_remaining_bar_border_radius: .25rem
+}
+@media (prefers-color-scheme: light) {
+    :host {
+        --_ui5_bar_subheader_margin-top: -.0625rem
+    }
+}
+@media (prefers-color-scheme: dark) {
+    :host {
+        --_ui5_bar_subheader_margin-top: -.125rem
+    }
 }`;export{_ as default};

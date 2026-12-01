@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-BREEVAXT.js";import{a as o}from"./chunk-YGQ7LAQG.js";var i={iw:"he",ji:"yi"},n=e=>i[e]||e,g={getModernLanguage:n,getLanguageTag:()=>o().toString(),getTimezone:()=>t.getTimezone(),setTimezone:()=>{}},m=g;export{m as a};

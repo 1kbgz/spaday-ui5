@@ -1,0 +1,1 @@
+import{a as i}from"./chunk-X7TUWKC4.js";import{a as o}from"./chunk-QT7VJRDU.js";import{b as t}from"./chunk-MNCQVEZB.js";function n(){return t(i,{icon:this._icon,tooltip:this._tooltip,onClick:this._onClick,design:o.Transparent})}export{n as a};
